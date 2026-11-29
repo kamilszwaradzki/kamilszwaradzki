@@ -16,7 +16,7 @@ Currently expanding into **Python/Django** and **Java/Spring**.
 | [subscription-service](https://github.com/kamilszwaradzki/subscription-service) | Recurring subscriptions, payment webhooks, retry logic, tests + CI | PHP · Symfony · Messenger · Docker |
 | [revenue-and-expense-ledger-ksir](https://github.com/kamilszwaradzki/revenue-and-expense-ledger-ksir) | Digital revenue & expense ledger (KPiR) for Polish sole proprietors | Symfony · React · PostgreSQL |
 | [django-budget-tracker](https://github.com/kamilszwaradzki/django-budget-tracker) | Budget tracking REST API with tests | Python · Django · DRF |
-| [githubrepos](https://github.com/kamilszwaradzki/githubrepos) | REST app consuming the GitHub API (repos, branches, commits) | Java · Spring |
+| [githubrepos](https://github.com/kamilszwaradzki/githubrepos) | GitHub repos API: virtual threads with concurrency limit, error mapping, WireMock tests, CI | Java 21 · Spring Boot |
 | [realtime-dashboard](https://github.com/kamilszwaradzki/realtime-dashboard) | Live system metrics under heavy load – WebSocket + backpressure | TypeScript · Angular |
 | [woocommerce-integration-with-api-demo](https://github.com/kamilszwaradzki/woocommerce-integration-with-api-demo) | WordPress plugin integrating WooCommerce with an external REST API | PHP · WordPress |
 
