@@ -1,4 +1,4 @@
-### Hi, I'm Kamil 👋
+### Hi, I'm Kamil!
 
 Backend developer (PHP · Symfony · Laravel) with ~6 years of commercial experience.
 I build REST APIs, integrations and async processing: PostgreSQL, Redis, RabbitMQ, Docker.
@@ -9,7 +9,7 @@ Currently expanding into **Python/Django** and **Java/Spring**.
 
 ---
 
-### ⭐ Featured projects
+### Featured projects
 
 | Project | What it shows | Stack |
 |---|---|---|
@@ -44,7 +44,7 @@ Currently expanding into **Python/Django** and **Java/Spring**.
 
 ---
 
-### 🛠️ Tech
+### Tech
 **Backend:** PHP, Symfony, Laravel, Python, Django, Java, Spring\
 **Data & messaging:** PostgreSQL, MySQL, MongoDB, Redis, RabbitMQ\
 **Frontend:** Vue.js, TypeScript, Angular, Chart.js\
